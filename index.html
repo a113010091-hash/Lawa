@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f6f3ed"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="description" content="每天十分鐘，從生活情境練習英文口說。"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css"><title>Speak Daily｜Lawa 的英文口說練習</title></head>
+<body><div class="layout">
+<header><a class="brand" href="#top"><span class="brand-icon">S<span>.</span></span><span>Speak Daily<small>每天十分鐘，開口說英文</small></span></a><button class="soft" id="progressBtn">學習紀錄</button></header>
+<main id="top">
+<section class="hero"><div><span class="kicker">5 週英文口說計畫</span><h1>Small steps,<br><em>real conversations.</em></h1><p>不用背整篇課文，從每天都會遇到的情境開始。</p><div class="hero-actions"><button id="startBtn" class="primary">開始今日練習 <span>→</span></button><span id="todayLesson" class="today-label"></span></div></div><aside class="goal"><div class="goal-top"><span>五週進度</span><strong id="progressNum">0 / 25</strong></div><div class="progress-bar"><div id="progressFill"></div></div><div class="week-dots" id="weekDots"></div><small>每週 5 次 · 每次 10 分鐘</small><div class="rule"></div><div class="timer-head"><span>專注練習</span><button id="resetTimer" class="text-btn">重設</button></div><div class="timer" id="timer">10:00</div><button id="timerBtn" class="timer-button">開始計時</button><p id="timerNote" aria-live="polite"></p></aside></section>
+<section class="scenarios" aria-labelledby="scenarioHeading"><div class="section-header"><h2 id="scenarioHeading">選擇練習情境</h2><span>生活英文 · 初級</span></div><div id="scenarioList" class="scenario-list"></div></section>
+<section class="lesson" id="lesson">
+<div class="lesson-header"><div><span class="kicker" id="lessonTag"></span><h2 id="lessonTitle"></h2><p id="lessonDesc"></p></div><div class="lesson-icon" id="lessonIcon"></div></div>
+<nav class="tabs" aria-label="練習內容"><button data-tab="words" class="active" aria-selected="true">單字句型</button><button data-tab="dialogue" aria-selected="false">情境對話</button><button data-tab="practice" aria-selected="false">開口練習</button><button data-tab="quiz" aria-selected="false">小測驗</button></nav>
+<div id="lessonContent"></div><div class="lesson-footer"><span id="lessonStatus" aria-live="polite"></span><button id="completeBtn" class="primary">登記今日練習</button></div></section>
+<section class="tip"><div class="tip-icon">✦</div><div><h3>今日英文小習慣</h3><p>看美劇時開啟雙語字幕，挑一句生活中會用到的台詞，暫停並跟著念三次。</p></div></section>
+<footer>Speak Daily · Lawa 的五週口說練習<br>發音使用裝置內建英語語音。進度儲存在此瀏覽器。</footer>
+</main></div>
+<dialog id="progressDialog"><div class="section-header"><h2>我的學習紀錄</h2><button id="closeProgress" class="text-btn">關閉</button></div><div id="progressContent"></div></dialog>
+<script src="./data.js"></script><script src="./app.js"></script></body></html>
